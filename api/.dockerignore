@@ -1,0 +1,9 @@
+.idea
+.gitattributes
+.dockerignore
+info.log
+db.sqlite3
+.github
+Dockerfile
+logs
+nginx.conf
